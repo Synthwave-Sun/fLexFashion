@@ -1,4 +1,4 @@
-# fLexFashion
+# fLex Fashion
 Search Wildstar's entire database of wardrobe items, preview and dye them.  Custom sets can be saved so you can keep track of what pieces and dyes you want.
 
 ## New
